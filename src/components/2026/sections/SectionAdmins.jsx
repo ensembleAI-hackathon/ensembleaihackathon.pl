@@ -318,7 +318,7 @@ const SectionAdmins = () => {
         <a
           className="short_img"
           target="_blank"
-          href="https://www.facebook.com/knsigolem/?locale=pl_PL"
+          href="https://golem.ii.pw.edu.pl/"
         >
           <img
             style={{ borderRadius: "5%" }}
