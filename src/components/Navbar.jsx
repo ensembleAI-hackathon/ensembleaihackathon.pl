@@ -14,10 +14,6 @@ const NavBar = () => {
 
   const { t } = useTranslation();
 
-  const openModal = () => {
-    setIsModalOpen(true);
-  };
-
   const closeModal = () => {
     setIsModalOpen(false);
   };
@@ -38,11 +34,9 @@ const NavBar = () => {
   };
 
   const currentEditionNavLinks = [
-    { id: 1, link: "#about", text: t("aboutProject") },
-    { id: 2, link: "#timeline", text: t("timeline") },
-    { id: 3, link: "#faq", text: t("faq") },
-    { id: 4, link: "#partners", text: t("partners") },
-    { id: 5, link: "#admins", text: t("admins") },
+    { id: 1, link: "#throwback", text: t("throwback") },
+    { id: 2, link: "#partners", text: t("partners") },
+    { id: 3, link: "#admins", text: t("admins") },
   ];
 
   const previousEditionNavLinks = [
@@ -79,16 +73,6 @@ const NavBar = () => {
                   </Link>
                 </li>
               ))}
-              <li className="nav-item">
-                <a
-                  href="documents/regulamin_2026.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {t("regulations")}
-                </a>
-                {/* <a onClick={openModal}>{t("regulations")}</a> */}
-              </li>
               <PreviousEditionsPicker />
             </>
           ) : (
@@ -130,9 +114,6 @@ const NavBar = () => {
                     </Link>
                   </li>
                 ))}
-                <li className="mobile-nav-item">
-                  <a href="documents/regulamin_2026.pdf">{t("regulations")}</a>
-                </li>
                 <PreviousEditionsPicker onClick={() => setNav(!nav)} />
               </>
             ) : (
