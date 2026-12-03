@@ -4,7 +4,7 @@ const SectionAbout = () => {
   const { t } = useTranslation();
 
   const infoData = [
-    { question: `${t("when")}`, answers: [`${t("exactHackathonDate27")}`] },
+    { question: `${t("when")}`, answers: [`${t("exactHackathonDate")}`] },
     {
       question: `${t("where")}`,
       answers: [`${t("warsaw")}`],
