@@ -40,9 +40,8 @@ const NavBar = () => {
   const currentEditionNavLinks = [
     { id: 1, link: "#about", text: t("aboutProject") },
     { id: 2, link: "#timeline", text: t("timeline") },
-    { id: 3, link: "#faq", text: t("faq") },
-    { id: 4, link: "#partners", text: t("partners") },
-    { id: 5, link: "#admins", text: t("admins") },
+    { id: 3, link: "#partners", text: t("partners") },
+    { id: 4, link: "#admins", text: t("admins") },
   ];
 
   const previousEditionNavLinks = [
@@ -53,13 +52,13 @@ const NavBar = () => {
   ];
 
   const isGalleryPage = location.pathname.endsWith("/gallery");
-  const isCurrentEdition = location.pathname.startsWith("/2026");
+  const isCurrentEdition = location.pathname.startsWith("/2027");
 
   return (
     <div className="nav-bar">
       <div className="logo">
         <Link to="/" onClick={scrollToTop}>
-          <img id="logo" src="images/logos_26/LOGO_ROK_białe.svg" alt="logo" />
+          <img id="logo" src="images/logos_27/LOGO_ROK.svg" alt="logo" />
         </Link>
       </div>
       <div className="menu-wrapper">
@@ -80,14 +79,7 @@ const NavBar = () => {
                 </li>
               ))}
               <li className="nav-item">
-                <a
-                  href="documents/regulamin_2026.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {t("regulations")}
-                </a>
-                {/* <a onClick={openModal}>{t("regulations")}</a> */}
+                <a onClick={openModal}>{t("regulations")}</a>
               </li>
               <PreviousEditionsPicker />
             </>
@@ -131,7 +123,14 @@ const NavBar = () => {
                   </li>
                 ))}
                 <li className="mobile-nav-item">
-                  <a href="documents/regulamin_2026.pdf">{t("regulations")}</a>
+                  <a
+                    onClick={() => {
+                      setNav(!nav);
+                      openModal();
+                    }}
+                  >
+                    {t("regulations")}
+                  </a>
                 </li>
                 <PreviousEditionsPicker onClick={() => setNav(!nav)} />
               </>

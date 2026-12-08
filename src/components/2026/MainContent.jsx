@@ -1,9 +1,7 @@
 import SectionMain from "./sections/SectionMain";
-import SectionAbout from "./sections/SectionAbout";
-import SectionAdmins from "./sections/SectionAdmins";
-import SectionTimeline from "./sections/SectionTimeline";
-import SectionFaq from "./sections/SectionFaq";
 import SectionPartners from "./sections/SectionPartners";
+import SectionAdmins from "./sections/SectionAdmins";
+import SectionReport from "./sections/SectionReport";
 import SectionWrapper from "../SectionWrapper";
 
 const MainContent2026 = () => {
@@ -13,13 +11,7 @@ const MainContent2026 = () => {
         <SectionMain />
       </SectionWrapper>
       <SectionWrapper direction="fade-right">
-        <SectionAbout />
-      </SectionWrapper>
-      <SectionWrapper direction="fade-left">
-        <SectionTimeline />
-      </SectionWrapper>
-      <SectionWrapper direction="fade-right">
-        <SectionFaq />
+        <SectionReport />
       </SectionWrapper>
       <SectionWrapper direction="fade-left">
         <SectionPartners />

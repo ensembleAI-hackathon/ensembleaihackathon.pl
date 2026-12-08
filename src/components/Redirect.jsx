@@ -5,7 +5,7 @@ const Redirect = () => {
   const navigate = useNavigate();
 
   useEffect(() => {
-    navigate("/2026");
+    navigate("/2027");
   }, [navigate]);
 
   return null;
